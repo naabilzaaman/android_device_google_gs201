@@ -142,6 +142,7 @@ BOARD_AVB_INIT_BOOT_ROLLBACK_INDEX_LOCATION := 4
 # Verified Boot
 ifneq ($(WITH_AVB),true)
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
+BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --prop com.android.build.boot.security_patch:$(BOOT_SECURITY_PATCH)
 endif
 
 TARGET_USERIMAGES_USE_EXT4 := true
