@@ -399,7 +399,7 @@ PRODUCT_PACKAGES += \
 
 # Parts
 PRODUCT_PACKAGES += \
-    GoogleParts
+    # GoogleParts
 
 # Properties
 TARGET_PRODUCT_PROP += device/google/gs201/product.prop
@@ -434,7 +434,7 @@ PRODUCT_COPY_FILES += \
 endif
 
 # Touch
-include hardware/google/pixel/touch/device.mk
+# include hardware/google/pixel/touch/device.mk
 
 # VINTF
 DEVICE_MANIFEST_FILE += \
